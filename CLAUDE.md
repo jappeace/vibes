@@ -94,7 +94,7 @@ The rules for comments live in the `code-comments` skill. Load it before
 writing, editing or reviewing any comment or declaration documentation. The
 short version: readers can read code, so a comment gives the why, a contract
 for callers, or the reason behind an oddity; it never narrates how the
-implementation works.
+implementation works. Comments are in English, also in a Dutch project.
 
 # Style
 - Avoid using wildcards on pattern matching if possible, always write out all cases.
