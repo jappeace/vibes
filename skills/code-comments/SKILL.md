@@ -108,6 +108,9 @@ Review every added or changed comment:
 4. Would the comment survive the next refactor of the lines beneath it? If it
    is pinned to the current shape of the code, that is a sign it narrates
    rather than explains.
+5. Is it English throughout? A comment in another language, or one that
+   mixes languages, gets translated whole; only quoted customer-facing text
+   keeps its own language.
 
 When invoked directly on a diff, apply this checklist to every comment in the
 diff and fix what fails it.
