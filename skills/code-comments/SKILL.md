@@ -63,6 +63,14 @@ explanation. Do not refactor merely to eliminate a useful comment.
 
 ## Form
 
+- Write every comment in English, declaration documentation and
+  `Decision:` comments included, even in a project whose customers, texts
+  and existing comments are Dutch. Quoted customer-facing text stays in its
+  own language. When you edit a comment in another language, translate the
+  whole comment; never append English to it, and never extend it in its
+  original language (les: megavid #397, 1 dec 2026, where Dutch outreach
+  comments were edited in Dutch and English sentences were appended to
+  Dutch ones).
 - Ordinary implementation comments are one or two sentences. Above three
   prose lines at normal wrapping width, stop and shorten. Keep extra detail
   only when removing it loses necessary information; do not split one
