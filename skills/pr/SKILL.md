@@ -33,7 +33,8 @@ git log --oneline -10
 Identify:
 - Current branch name
 - What remote to push to (check `git remote -v`)
-- What the base branch is (usually `master` or `main`)
+- What the base branch is (`master` or `main`, never the branch of
+  another open PR: no stacked PRs, see the Workflow section of CLAUDE.md)
 
 ### 2. Check for existing PRs on this branch
 

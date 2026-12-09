@@ -191,4 +191,11 @@ implementation works. Comments are in English, also in a Dutch project.
 - Commit your changes, message should contain the summary of the done work, the first line should be synopsis of that. At the end of the message include the prompt.
 - Push the changes, don't force push.
 - Open a pull request with the changes on github, you can target snoyberg/keter and winterland1989/mysql-haskell directly, otherwise make sure to target jappeace repository, or jappeace-sloth if jappeace don't exist.
+- Never make stacked PRs: a PR is based on master, never on the branch
+  of another open PR, and no PR has to wait for another one to merge
+  first. When changes depend on each other, put them together in one
+  PR, even if that makes it large. Every PR in a stack has to be
+  rebased when the one below it changes, and none of them can be
+  reviewed or merged on its own. Unrelated changes, each of which
+  stands on its own against master, may still go in separate PRs.
 - You're done once CI passes on github, if it doesn't trigger because it's out of sync, rebase then, you've to wait until it passes.
