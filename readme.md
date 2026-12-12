@@ -232,6 +232,12 @@ Linux only — `systemd-nspawn` is part of systemd and has no macOS equivalent.
 | ryan    | Andrew Ryan of Rapture. The first non-Anthropic instance: opencode with an OpenAI model. Builders earn respect, parasites get cut out, "would you kindly" is treated as an attack. |
 | vanilla | Unconfigured Claude — no CLAUDE.md, no skills. For showcasing what a stock Claude does vs. a configured one. |
 
+## Environmental absolution
+Running these agents costs energy. A rough estimate of the CO2 involved, and
+the research into which charity makes up for it best (Kuwi, Trees for All or
+Justdiggit), is in
+[docs/environmental-absolution.md](docs/environmental-absolution.md).
+
 ## WARNING
 I've seen it attempt to write into `/etc/shadow`
 to solve the home folder not being writable.
