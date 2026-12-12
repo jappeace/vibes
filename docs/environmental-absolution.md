@@ -10,9 +10,19 @@ Jappie gives €11.20 a month (€134.40 a year) to
 [Justdiggit](https://justdiggit.org/). That is the price of Kuwi's
 "Planter +" plan, which was the starting point of this research.
 
-At Justdiggit's 2025 figures that money corresponds to roughly 185 regrown
-trees a year. At Kuwi's 2023 figures it would have been about 34 planted
-trees a year.
+What €11.20 a month buys in trees:
+
+| | Trees per month |
+|---|---|
+| Kuwi's promise for Planter +, as Jappie read it on their plan | 24 |
+| Kuwi at its 2023 figures (€4.00 of income per tree) | about 3 |
+| Justdiggit at its 2025 figures (€0.72 of income per tree) | about 15.5 |
+
+So Kuwi's own accounts back about an eighth of what its marketing promises,
+while Justdiggit comes to about two thirds of that promise without making
+it. The figure of 24 was not found on the pages fetched for this research,
+so it rests on Jappie's reading. A regrown tree is also a different unit from
+a planted one, see the comparison below.
 
 Justdiggit sells no carbon credits and this research did not check whether
 it makes a CO2 claim per tree. So this is a donation towards regreening, and
