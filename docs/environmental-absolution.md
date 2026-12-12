@@ -61,13 +61,16 @@ These are nearly all avoidance credits, the cheapest kind. The weak spot is
 whether the avoidance would have happened anyway:
 
 - The Thai wind farm on the list is an 80 MW commercial park owned by a
-  subsidiary of Thailand's largest power producer, running since 2016.
+  subsidiary of EGCO, a large listed power producer (by its own account the
+  third-largest in Thailand), running since 2016.
 - A 2024 review in Nature Communications of 2,346 projects found that under
   16% of issued credits were real reductions: cookstoves 11%, avoided
   deforestation 25%, and no measurable effect for wind power.
 - The Rimba Raya project had its licence revoked by Indonesia and its
   registry account suspended by Verra in May 2024. A Jakarta court voided the
-  revocation in July 2024. Nothing newer was found.
+  revocation in July 2024, but Carbon Pulse reported in July 2026 that
+  Indonesia's Supreme Court overturned that reinstatement. The article is
+  paywalled, so only its headline and summary were read.
 
 ### Where the money goes
 
@@ -154,8 +157,9 @@ Reasons for some caution:
 
 ## Tax
 
-This is general Dutch tax knowledge, not checked against a source for this
-specific case, so ask the bookkeeper before relying on it.
+Only the gift deduction rules below were checked against the Belastingdienst.
+The rest is general Dutch tax knowledge, so ask the bookkeeper before relying
+on it.
 
 - Offsetting one's own living is a private expense, whatever the legal form
   of the business.
@@ -164,10 +168,17 @@ specific case, so ask the bookkeeper before relying on it.
   that apply since September 2026 forbid "climate neutral" claims that rest
   on offsets, which removes most of that marketing value.
 - Privately a donation only counts for the gift deduction if the charity has
-  ANBI status, and €134 a year stays under the threshold unless more is given
-  elsewhere.
+  ANBI status. Justdiggit states in its 2025 annual report that it has had
+  that status since 8 December 2010.
+- As an ordinary gift, €134 a year stays under the threshold (1% of the
+  threshold income, at least €60) unless more is given elsewhere.
+- As a periodic gift there is no threshold, so the whole amount is
+  deductible. The conditions: the same amount every year, for at least five
+  years, laid down with a notary or in a private deed of gift, and nothing
+  received in return.
 
-The donation is paid privately.
+The donation is paid privately. Setting it up as a periodic gift with
+Justdiggit is the way to make it deductible.
 
 ## Not checked
 
@@ -190,6 +201,10 @@ The donation is paid privately.
 - [Max Planck summary of Probst et al.](https://www.mpg.de/23737687/climate-impact-of-carbon-crediting-projects-is-substantially-overestimated)
 - [S&P Global: Verra suspends Rimba Raya proponent's account](https://www.spglobal.com/commodityinsights/en/market-insights/latest-news/energy-transition/052124-verra-suspends-registry-account-of-rimba-raya-projects-proponent)
 - [REDD-Monitor: Jakarta court overturns Rimba Raya revocation](https://reddmonitor.substack.com/p/jakarta-state-administrative-court)
+- [Carbon Pulse: Indonesia's top court quashes REDD+ project's licence reinstatement](https://carbon-pulse.com/532105/)
+- [Kuwi project page: Chaiyaphum wind farm](https://nl.kuwi.org/chaiyaphum-windenergieproject/)
+- [EGCO: share of Thailand's contracted capacity](https://sustainability.egco.com/en/economy/excellence-generation)
+- [Belastingdienst: aftrek giften 2026](https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/aftrek_giften)
 - [Trees for All jaarverslag 2025](https://treesforall.nl/app/uploads/2026/05/Trees-for-All-jaarverslag-2025.pdf)
 - [Justdiggit Annual Report 2025](https://justdiggit.org/wp-content/uploads/2026/05/Justdiggit-Annual-report-2025.pdf)
 - [Justdiggit Annual Report 2024](https://justdiggit.org/wp-content/uploads/2025/05/Justdiggit-Annual-Report-2024.pdf)
