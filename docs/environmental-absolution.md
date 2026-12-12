@@ -15,17 +15,19 @@ What €11.20 a month buys in trees:
 | | Trees per month |
 |---|---|
 | Kuwi's promise for Planter +, as Jappie read it on their plan | 24 |
-| Kuwi at its 2023 figures (€2.40 to €4.00 of income per tree) | about 3 to 5 |
+| Kuwi at its 2023 figures (€2.40 to €4.50 of income per tree) | about 2.5 to 5 |
 | Justdiggit at its 2025 figures (€0.72 of income per tree) | about 15.5 |
 
 The figure of 24 was not found on the pages fetched for this research, so it
 rests on Jappie's reading. If it is right, Kuwi's own accounts back roughly
-an eighth to a fifth of the promise, while Justdiggit comes to about two
+a tenth to a fifth of the promise, while Justdiggit comes to about two
 thirds of it without making it.
 
 The range for Kuwi exists because its 2023 report contradicts itself: the
 headline says 302,000 trees funded, while the cumulative chart on the same
-page rises by about 510,000 trees in 2023. A regrown tree is also a different
+page rises by about 510,000 trees in 2023. It also gives two incomes: funds
+raised of €1,349,300 on that page and total revenue of €1,209,050 in the
+income statement. The range spans all pairings. A regrown tree is also a different
 unit from a planted one, see the comparison below.
 
 Justdiggit sells no carbon credits and this research did not check whether
@@ -126,7 +128,7 @@ checking.
 |---|---|---|---|
 | Trees reported | 302,000 to about 510,000 planted | over 1.8 million planted | 9.1 million regenerated |
 | Programme spend per tree | €0.93 to €1.57 | about €4.30 | about €0.38 |
-| Total income per tree | €2.40 to €4.00 | about €5.30 | about €0.72 |
+| Total income per tree | €2.40 to €4.50 | about €5.30 | about €0.72 |
 | Income spent on goal | 56% | 88.9% | 63.6% (83.5% in 2024) |
 | Audited | no | yes | yes |
 
@@ -134,7 +136,9 @@ Notes on the table:
 
 - Kuwi's tree count is a range because its 2023 report gives a headline of
   302,000 trees funded and a cumulative chart that rises by about 510,000 in
-  the same year. The chart value was read off the image.
+  the same year. The chart value was read off the image. The income per tree
+  also depends on which of the report's two income figures is used
+  (€1,209,050 or €1,349,300).
 - The Trees for All per-tree figures are on the high side, because its
   planting budget also covers CO2 compensation projects.
 - The Justdiggit per-tree figures understate what a donation buys, because
